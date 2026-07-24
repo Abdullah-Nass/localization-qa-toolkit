@@ -36,22 +36,22 @@ python qa_check.py <file.xliff>
 
 ```
 =============================================
-  XLIFF FILE: sample_ar_2.0.xliff
+  XLIFF FILE: content/sample_ar_2.0.xliff
 =============================================
-  Total strings     : 5
-  Translated        : 4
-  Untranslated      : 1
-  Completion        : 80.0%
+  Checking unit welcome_message... OK
+  Checking unit greeting... OK
+  Checking unit sign_out... OK
+  Checking unit logo... ISSUE
 
-  Untranslated strings:
-    - "Forgot password?"
+  ==================================================
+  TOTAL ISSUES: 1
+  ==================================================
 
-  No placeholder mismatches
-
-  Identical matches (1):
-       Brave
-           Source: Brave
-          Target: Brave
+  Unit logo
+  Source: Brave
+  Target:
+  Rule Issues: untranslated_empty
+  LLM Notes: LLM check failed
 ```
 
 ### LLM semantic checks
