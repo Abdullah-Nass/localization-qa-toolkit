@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ar" original="app.json" datatype="plaintext">
+    <body>
+      <trans-unit id="1">
+        <source>Dashboard</source>
+        <target>لوحة التحكم</target>
+      </trans-unit>
+      <trans-unit id="2">
+        <source>Notifications</source>
+        <target>الاشعارات</target>
+      </trans-unit>
+      <trans-unit id="3">
+        <source>Your session has expired</source>
+        <target>انتهت صلاحية جلستك</target>
+      </trans-unit>
+      <trans-unit id="4">
+        <source>Search</source>
+        <target>بحث</target>
+      </trans-unit>
+      <trans-unit id="5">
+        <source>No results found</source>
+        <target>لم يتم العثور على نتائج</target>
+      </trans-unit>
+      <trans-unit id="6">
+        <source>Save changes</source>
+        <target>حفظ التغييرات</target>
+      </trans-unit>
+      <trans-unit id="7">
+        <source>Delete account</source>
+        <target>حذف الحساب</target>
+      </trans-unit>
+      <trans-unit id="8">
+        <source>You {Count, plural, =0 {have no projects} one {have # project} other {have # projects}
+}.</source>
+        <target>{Count, plural, =0 {ليس لديك مشاريع} one {لديك # مشروع} two {لديك مشروعين #} few {لديك # مشاريع} many {لديك # مشروع} other {لديك # مشروع}}</target>
+      </trans-unit>
+      <trans-unit id="9">
+        <source>Your ID is: %d</source>
+        <target>رقمك التعريفي هو:</target>
+      </trans-unit>
+      <trans-unit id="10">
+        <source>Visit</source>
+        <target>Visit</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

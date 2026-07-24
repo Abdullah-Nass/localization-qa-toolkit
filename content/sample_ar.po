@@ -1,0 +1,37 @@
+# Arabic translation
+# Project: TraDep
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ar\n"
+
+msgid "Welcome {username}"
+msgstr "مرحبًا بك {username}"
+
+msgid "Sign in to your account"
+msgstr "سجّل الدخول إلى حسابك"
+
+msgid "Forgot your password?"
+msgstr ""
+
+msgid "Submit"
+msgstr "إرسال"
+
+msgid "Cancel"
+msgstr ""
+
+msgid "Error: invalid input"
+msgstr "خطأ: إدخال غير صالح"
+
+msgid "Loading, please wait..."
+msgstr ""
+
+msgid "Profile settings"
+msgstr "إعدادات الملف الشخصي"
+
+msgid "Log out"
+msgstr ""
+
+msgid "Your ID is: %d"
+msgstr ""
